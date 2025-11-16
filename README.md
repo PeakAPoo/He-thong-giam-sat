@@ -22,9 +22,6 @@ pip install -r requirements.txt
 
 streamlit run main.py
 
-# 🧽 3. Tắt môi trường ảo khi không dùng nữa
+## Tắt môi trường ảo khi không dùng nữa
 
 deactivate
-
-
-"# He-thong-giam-sat" 
